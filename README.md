@@ -32,7 +32,6 @@ A modern and responsive Counter App built using **HTML, CSS, and JavaScript**. I
 Counter-App-
 │── bg.png
 │── index.html
-│── previewofcounter.png   
 │── README.md              
 │── script.js
 └── style.css
